@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "updated": "2026-11-16T17:03:54.584Z",
+  "updated": "2026-11-23T20:37:44.221Z",
   "dashboard": {
-    "date": "2026-11-16",
+    "date": "2026-11-23",
     "bands": [
       {
         "active": 4,
-        "pendings": 2,
+        "pendings": 1,
         "sales3mo": 2
       },
       {
         "active": 5,
-        "pendings": 2,
-        "sales3mo": 6
+        "pendings": 1,
+        "sales3mo": 5
       },
       {
         "active": 13,
         "pendings": 1,
-        "sales3mo": 6
+        "sales3mo": 4
       },
       {
         "active": 0,
@@ -25,7 +25,7 @@
         "sales3mo": 1
       },
       {
-        "active": 1,
+        "active": 0,
         "pendings": 0,
         "sales3mo": 0
       },
@@ -483,6 +483,24 @@
       },
       "b2": {
         "active": 1,
+        "pendings": 0,
+        "sales3mo": 0
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "b0": {
+        "active": 9,
+        "pendings": 2,
+        "sales3mo": 7
+      },
+      "b1": {
+        "active": 13,
+        "pendings": 3,
+        "sales3mo": 5
+      },
+      "b2": {
+        "active": 0,
         "pendings": 0,
         "sales3mo": 0
       }
